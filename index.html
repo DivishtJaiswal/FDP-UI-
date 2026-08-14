@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MNIST CNN Digit Classifier</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>MNIST CNN Digit Classifier</h1>
+      <p class="subtitle">Upload a handwritten digit image and get the CNN prediction.</p>
+
+      <label class="upload-area" for="imageInput">
+        <span class="upload-icon">↑</span>
+        <strong>Choose an image</strong>
+        <span>PNG, JPG or JPEG</span>
+      </label>
+
+      <input id="imageInput" type="file" accept="image/png,image/jpeg,image/jpg">
+
+      <p id="fileName" class="file-name">No image selected</p>
+
+      <div class="preview-wrap">
+        <img id="preview" alt="Selected digit preview">
+      </div>
+
+      <button id="predictButton" disabled>Predict Digit</button>
+
+      <div id="loading" class="status hidden">Sending image to CNN...</div>
+
+      <div id="result" class="result hidden">
+        <p>Predicted Digit</p>
+        <div id="prediction" class="digit">-</div>
+        <p>Confidence: <strong id="confidence">-</strong></p>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
